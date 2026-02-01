@@ -7,6 +7,7 @@ import (
 	"time"
 )
 
+// The main function is the entry point for the application.
 func main() {
 	fmt.Println("hello world")
 	fmt.Println("The time is:", time.Now())
