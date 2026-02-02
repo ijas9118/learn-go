@@ -15,5 +15,5 @@ func main() {
 	fmt.Println("Square root of 49:", math.Sqrt(49))
 
 	// Round PI to two decimal places
-	fmt.Println("Value of PI:", math.Round(math.Pi * 100) / 100)
+	fmt.Println("Value of PI:", math.Round(math.Pi*100)/100)
 }
