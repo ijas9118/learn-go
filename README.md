@@ -17,50 +17,23 @@ A comprehensive collection of Go examples documenting my progression from basics
 
 ## Topics
 
-<table>
-<tr>
-<td width="50%">
+### 🎯 Fundamentals
+[Hello World](./1-hello-world) • [Values](./2-values) • [Variables](./3-variables) • [Constants](./4-constants)
 
-### Fundamentals
-- [Hello World](./1-hello-world)
-- [Values](./2-values)
-- [Variables](./3-variables)
-- [Constants](./4-constants)
+### 🔀 Control Flow
+[For Loop](./5-for-loop) • [If-Else](./6-if-else) • [Switch](./7-switch)
 
-### Control Flow
-- [For Loop](./5-for-loop)
-- [If-Else](./6-if-else)
-- [Switch](./7-switch)
+### 📦 Data Structures
+[Arrays](./8-arrays) • [Slices](./9-slices) • [Maps](./10-maps)
 
-### Data Structures
-- [Arrays](./8-arrays)
-- [Slices](./9-slices)
-- [Maps](./10-maps)
+### ⚙️ Functions & OOP
+[Functions](./11-functions) • [Closures](./12-closure) • [Pointers](./13-pointers) • [Structs](./14-structs) • [Interfaces](./15-interfaces) • [Enums](./16-enums) • [Generics](./17-generics)
 
-</td>
-<td width="50%">
+### ⚡ Concurrency
+[Goroutines](./18-go-routine) • [Channels](./19-channels) • [Mutex](./20-mutex)
 
-### Functions & OOP
-- [Functions](./11-functions)
-- [Closures](./12-closure)
-- [Pointers](./13-pointers)
-- [Structs](./14-structs)
-- [Interfaces](./15-interfaces)
-- [Enums](./16-enums)
-- [Generics](./17-generics)
-
-### Concurrency
-- [Goroutines](./18-go-routine)
-- [Channels](./19-channels)
-- [Mutex](./20-mutex)
-
-### Practical
-- [File Handling](./21-file-handling)
-- [Packages](./22-packages)
-
-</td>
-</tr>
-</table>
+### 🛠️ Practical
+[File Handling](./21-file-handling) • [Packages](./22-packages)
 
 ## Getting Started
 
